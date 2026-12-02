@@ -2,8 +2,8 @@ import os
 import csv
 from PIL import Image
 
-labels_dir = "/home/students-asn33/Téléchargements/Licence_Plate_CV/License Plate Detector.v2i.yolov8/test/labels"
-images_dir = "/home/students-asn33/Téléchargements/Licence_Plate_CV/License Plate Detector.v2i.yolov8/test/images"
+labels_dir = "data/license-plate-detector/test/labels"
+images_dir = "data/license-plate-detector/test/images"
 output_csv = "ground_truth.csv"
 
 def yolo_to_bbox(x_center_norm, y_center_norm, width_norm, height_norm, img_w, img_h):

@@ -32,7 +32,7 @@ class Detector:
 
         # Initialize models
         self.car_model = YOLO("yolov8n.pt")
-        self.plate_model = YOLO("runs/detect/train3/weights/best.pt")
+        self.plate_model = YOLO("weights/license_plate_yolov8n.pt")
         self.tracker = Sort()
 
         # MOT metrics

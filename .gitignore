@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Dataset, training runs and generated outputs
+data/
+runs/
+output/
+ground_truth.csv
+
+# Base model (downloaded automatically by Ultralytics)
+yolov8n.pt
+
+# Secrets
+.env

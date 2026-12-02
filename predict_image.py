@@ -10,7 +10,7 @@ class ImDetector:
         self.show_cars = show_cars
         
         # Load models
-        self.plate_model = YOLO("runs/detect/train3/weights/best.pt")  # Modèle plaques
+        self.plate_model = YOLO("weights/license_plate_yolov8n.pt")  # Modèle plaques
         self.car_model = YOLO("yolov8n.pt") if show_cars else None     # Modèle COCO pour voitures
         
         # Colors for visualization
